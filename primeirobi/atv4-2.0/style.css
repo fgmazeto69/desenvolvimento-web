@@ -1,0 +1,26 @@
+body {
+    display: grid;
+    grid-template-areas: 
+    "header"
+    "nav"
+    "main"
+    "footer";
+}
+
+header {grid-area: header; }
+nav {grid-area: nav; }
+main {grid-area: main; }
+footer {grid-area: footer; }
+
+main {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+}
